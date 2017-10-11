@@ -14,6 +14,8 @@ vulnerability scans. It travels through the site's map and scans it for vulnerab
 # Anti-(D)DoS testers
 
 * <https://github.com/shekyan/slowhttptest>
+* <https://github.com/processone/tsung>
+* Siege: <https://www.joedog.org/>
 
 # (D)DoS protection
 
