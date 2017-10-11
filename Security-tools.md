@@ -11,10 +11,8 @@ in the application:
 * [OWASP ZAP](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project): ZAP allows for web
 vulnerability scans. It travels through the site's map and scans it for vulnerabilities.
 
-# Stress testers
+# Anti-(D)DoS testers
 
-* <https://github.com/hellgrenj/hulken>
-* <https://github.com/legraphista/stresser>
 * <https://github.com/shekyan/slowhttptest>
 
 # (D)DoS protection
