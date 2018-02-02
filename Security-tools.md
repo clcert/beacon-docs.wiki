@@ -6,6 +6,10 @@ in the application:
 * [Bandit](https://github.com/openstack/bandit): This analyzes Python (Flask) code for security vulnerabilities.
 * [Gixy](https://github.com/yandex/gixy): This analyzes NginX's configuration for security vulnetabilities.
 
+# Dependency analyzers
+
+* [Safety](https://pyup.io/safety/): Analyzes pip environments for insecure packages.
+
 # Web Security Scanners
 
 * [OWASP ZAP](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project): ZAP allows for web
