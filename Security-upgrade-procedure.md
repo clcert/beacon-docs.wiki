@@ -2,7 +2,7 @@
 
 ## Python packages
 
-Use the [Beacon Security Analysis](https://github.com/clcert/beacon-security-analysis) tool, and search for safety reports. If a package is insecure, upgrade to the next bugfix version on the requirements.txt file and then upgrade the service.
+Use the [Beacon Security Analysis](https://github.com/clcert/beacon-security-analysis) tool, and search for `safety` reports. If a package is insecure, upgrade to the next bugfix version on the requirements.txt file and then upgrade the service.
 
 ## Docker images 
 
