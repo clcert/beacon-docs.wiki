@@ -6,6 +6,8 @@ Use the [Beacon Security Analysis](https://github.com/clcert/beacon-security-ana
 
 ## Docker images 
 
+# Test changes locally first
+
 # Establish maintenance windows
 
 Find addequate moments for upgrade, especially in critical services, like the generator, collector and nginx, then upgrade those services as detailed in the following section.
