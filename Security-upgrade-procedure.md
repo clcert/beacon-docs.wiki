@@ -2,11 +2,15 @@
 
 ## Python packages
 
-Use the [Beacon Security Analysis](https://github.com/clcert/beacon-security-analysis) tool, and search for `safety` reports. If a package is insecure, upgrade to the next bugfix version on the requirements.txt file and then upgrade the service.
+Use the [Beacon Security Analysis](https://github.com/clcert/beacon-security-analysis) tool, and look for `safety` reports. If a package is insecure, upgrade to the next bugfix version on the requirements.txt file and then upgrade the service.
 
 ## Docker images 
 
+Using the same Beacon Security Analysis tool, and search for `image` reports. You will find all available tags for all images included. Prioritize changes in patch versions. See [Semantic Versioning](https://semver.org/) for more information.
+
 # Test changes locally first
+
+That really goes without saying ;)
 
 # Establish maintenance windows
 
