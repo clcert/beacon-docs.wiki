@@ -2,7 +2,7 @@
 
 In terms of its architecture, the Random Beacon is fairly simple.
 
-![Component diagram](https://github.com/clcert/beacon-docker/blob/master/arch/beacon_docker_component_diagram_february_2018.png)
+![Component diagram](https://github.com/clcert/beacon-docker/blob/master/arch/beacon_docker_component_diagram_april_2018.png)
 
 According to the diagram, it's divided in two servers, each one of them with the following components:
 
@@ -17,6 +17,11 @@ According to the diagram, it's divided in two servers, each one of them with the
 * **Random bits storage**: 
 * **HSM**: 
 * **RNG**: 
+
+## Internal monitor server
+
+* **Backup database**:
+* **Consistency verifier**:
 
 # Architecture edition
 
