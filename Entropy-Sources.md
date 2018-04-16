@@ -12,3 +12,5 @@
 2. Public live videos.
 3. Financial data.
 4. Meteorological data.
+
+### How to add a new source in the middle of the execution
