@@ -16,7 +16,7 @@ $ docker-compose build --build-arg NEW_CHAIN=-n beacon-generator
 $ docker-compose up -d beacon-generator
 ```
 
-Remember to rebuild the `generator` module without the NEW_CHAIN argument before updating or restarting the module, in order to not create non wanted new start of chain.
+Remember to rebuild the `generator` module without the NEW_CHAIN argument before updating or restarting the module, in order to not create a non wanted start of chain.
 
 ```
 $ docker-compose rm -sf beacon-generator
