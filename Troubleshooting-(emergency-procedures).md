@@ -6,4 +6,14 @@ The following is a list of procedures in case of Beacon emergencies.
 
 ## Reconfigure main server (start same services in new machine)
 
-## Start a new chain 
+## Start a new chain
+
+The `generator` must be stopped (preferably at the beginning of the minute when the module is idle) and rebuild specifying the option that allows to create the first record as the beginning of a new chain. 
+
+```
+$ docker-compose stop beacon-generator
+$ docker-compose build --build-arg NEW_CHAIN=-n beacon-generator
+$ docker-compose up -d beacon-generator
+```
+
+### Why start a new chain?
