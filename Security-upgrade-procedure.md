@@ -23,11 +23,11 @@ When upgrading a service while still running, do the following:
 2. Upgrade the service using `docker-compose up -d --no-deps --build <service_name>`
 
 ### Updating priority list inside main server
-1. frontend
-2. api
-3. generator
-4. postgres
-5. redis
-6. monitor
+1. `frontend`
+2. `api`
+3. `generator`
+4. `postgres`
+5. `redis`
+6. `monitor`
 
 Is highly recommendable to update each of the modules separately (not together in the same command) to ensure a good synchronization between them.
