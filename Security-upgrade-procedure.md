@@ -25,8 +25,9 @@ When upgrading a service while still running, do the following:
 ### Updating priority list inside main server
 1. frontend
 2. api
-3. collector
-4. generator
-5. postgres
-6. redis
-7. monitor
+3. generator
+4. postgres
+5. redis
+6. monitor
+
+Is highly recommendable to update each of the modules separately (not together in the same command) to ensure a good synchronization between them.
