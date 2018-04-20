@@ -21,3 +21,12 @@ Find addequate moments for upgrade, especially in critical services, like the ge
 When upgrading a service while still running, do the following:
 1. Find your service name listing all of them using `docker-compose config --services`
 2. Upgrade the service using `docker-compose up -d --no-deps --build <service_name>`
+
+### Updating priority list inside main server
+1. frontend
+2. api
+3. collector
+4. generator
+5. postgres
+6. redis
+7. monitor
