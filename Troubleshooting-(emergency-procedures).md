@@ -4,7 +4,7 @@ The following is a list of procedures in case of Beacon emergencies.
 
 ## Restore Database from backup
 
-### Automatic Backup
+### Automatic backup
 
 ### Rearrange backups in external server
 
