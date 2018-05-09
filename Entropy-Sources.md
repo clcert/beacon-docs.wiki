@@ -14,3 +14,10 @@
 4. Meteorological data.
 
 ### How to add a new source in the middle of the execution
+
+1. Implement the new extractor in the `collector` project. Test it locally.
+2. Add the new source in the `populate_methods.py` file in the `api` project (make sure it uses the same name as the one implemented in the previous step). Test it locally.
+3. Stop `collector` in the production enviroment.
+4. Execute the following command in the _combiner_ server where `postgres-beacon` is running. Make sure to use the same values as the ones used in the previous steps: `docker exec -it $(docker-compose ps -q postgres-beacon) psql -Upostgres beacon_db -c "INSERT INTO sources VALUES (<next-id>, '<source-name>', 0, 60);"`
+5. Start again `collector` running the new configuration.
+6. Start again `api` running the new configuration.
