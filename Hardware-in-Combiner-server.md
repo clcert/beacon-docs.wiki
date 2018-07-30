@@ -51,3 +51,17 @@ Follow the instructions
 ```
 Use the same values as described before to generate keypair.
 The request certificate will be saved in `~/[outputFile]` (use extension .req)
+
+## Create a Self Signed Certificate
+1. Generate certificate using CMU (Certificate Management Utility), a tool provided by lunaclient.
+```
+$ cd ~
+$ /usr/safenet/lunaclient/bin/cmu selfsigncertificate
+Follow the instructions
+```
+2. Export certificate
+```
+$ cd ~
+$ /usr/safenet/lunaclient/bin/cmu export
+Follow the instructions
+```
