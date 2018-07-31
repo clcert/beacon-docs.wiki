@@ -1,7 +1,7 @@
 # Database Changes
 
-## Add new table (model)
-In order to add a new table (a new model), follow this steps:
+## Add or modify table (model)
+In order to add or modify a table (model), follow this steps:
 
 1. Update `beacon-api` in order to include the new model specification.
 2. Go to `beacon-api` container and start a `bash` session (`$ docker exec -it [beacon-container-full-name] bash`).
