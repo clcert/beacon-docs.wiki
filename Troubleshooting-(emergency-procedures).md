@@ -32,4 +32,17 @@ $ docker-compose build beacon-generator
 $ docker-compose up -d beacon-generator
 ```
 
-### Why start a new chain?
+### Upgrade from 1.0 to 2.0
+1. Stop `beacon-collector`, `beacon-generator`, `beacon-monitor` and `beacon-api`.
+2. Update `beacon-api` and migrate DB. Stop `beacon-api`
+3. Change version in app_info table.
+4. Set chainIndex and pulseIndex in old records: 
+```
+update records set "chainIndex" = 1;
+update records set "pulseIndex" = "id";
+```
+5. Update `beacon-monitor`
+6. Update `beacon-collector`
+7. Modify `.env` to establish NEW_CHAIN and update `beacon-generator`
+8. Restart `beacon-api`
+9. Restart `nginx-beacon`
