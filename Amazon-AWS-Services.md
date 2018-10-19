@@ -22,4 +22,3 @@
 
 - Real-time External Events Verifier
 - Automatic Pulse Backup
-- 
