@@ -12,3 +12,23 @@ Enter a `bash` console in `nginx-beacon` container: `$ docker exec -it nginx-bea
 > 1: enter a new webroot
 > webroot: /usr/share/nginx/html/beacon_home/
 ```
+
+## Generate new certificate using docker
+
+1. Stop service running on port 80
+2. Launch docker container and follow instructions:
+```
+$ docker pull certbot/certbot
+$ mkdir -m 740 ~/letsencrypt-dedis
+$ docker run -it -p 80:80 --volume ~/letsencrypt-dedis/:/etc/letsencrypt --privileged docker.io/certbot/certbot certonly
+> 1: Spin up a temporary webserver (standalone)
+> Enter email address: 
+> (A)gree
+> (Y)es to share email address
+> Please enter in your domain name(s)
+```
+3. Change permissions and mode of folder
+```
+$ sudo chmod 740 -R ~/letsencrypt-dedis
+$ sudo chown -R cgomez:cgomez ~/letsencrypt-dedis
+```
