@@ -1,4 +1,4 @@
-![](https://www.clcert.cl/img/logo-clcert.png)
+![](https://www.clcert.cl/assets/img/logo-clcert.svg)
 
 ## Randomness Beacon Development
 
