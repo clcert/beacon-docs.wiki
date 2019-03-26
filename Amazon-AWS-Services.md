@@ -12,12 +12,6 @@
 *name*: BeaconAvailabilityThreshold Alarm<br>
 *description*: an alarm is raised if there are two or more errors (exceptions raised) in the beaconAvailability lambda service. Then when the alarm is raised a notification will be send to BeaconAvailability SNS service. 
 
-## Beacon Chain Verifier
-
-*service*: AWS Lambda<br>
-*name*: beaconChainVerificator<br>
-*description*: under construction
-
 ## Automatic Pulse Backup
 
 *service*: AWS Lambda<br>
