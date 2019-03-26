@@ -22,6 +22,13 @@
 *name*: pulses (table)
 *description*: a documents database that stores the pulses collected by beaconSavePulses service.
 
+## Beacon Latency Monitor
+
+*service*: AWS Lambda<br>
+*name*: beaconLatencyMonitor<br>
+*description*: measures the time that the web server responds for database cached and not cached requests.
+
+
 # Under Construction
 
 - Real-time External Events Verifier
