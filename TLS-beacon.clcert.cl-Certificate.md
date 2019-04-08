@@ -32,3 +32,8 @@ $ docker run -it -p 80:80 --volume ~/letsencrypt-dedis/:/etc/letsencrypt --privi
 $ sudo chmod 740 -R ~/letsencrypt-dedis
 $ sudo chown -R cgomez:cgomez ~/letsencrypt-dedis
 ```
+
+## Update certificate of server running in Docker container
+
+1. Enter a console inside container: `$ docker exec -it <container-name> <bash|sh>`
+2. Update certificate: `$ certbot renew`
