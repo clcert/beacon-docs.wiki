@@ -13,7 +13,7 @@ Enter a `bash` console in `nginx-beacon` container: `$ docker exec -it nginx-bea
 > webroot: /usr/share/nginx/html/beacon_home/
 ```
 
-## Generate new certificate using docker
+## Generate new certificate using Docker (dedis/drand example)
 
 1. Stop service running on port 80
 2. Launch docker container and follow instructions:
