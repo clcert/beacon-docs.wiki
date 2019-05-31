@@ -16,6 +16,10 @@ Enter a `bash` console in `nginx-beacon` container: `$ docker exec -it nginx-bea
 ## Generate new certificate using Docker (dedis/drand example)
 
 1. Stop service running on port 80
+```
+$ docker stop nginx-beacon
+```
+
 2. Launch docker container and follow instructions:
 ```
 $ docker pull certbot/certbot
@@ -27,12 +31,17 @@ $ docker run -it -p 80:80 --volume ~/letsencrypt-dedis/:/etc/letsencrypt --privi
 > (Y)es to share email address
 > Please enter in your domain name(s)
 ```
+
 3. Change permissions and mode of folder
 ```
 $ sudo chmod 740 -R ~/letsencrypt-dedis
 $ sudo chown -R cgomez:cgomez ~/letsencrypt-dedis
 ```
 
+4. Restart service running on port 80
+```
+$ docker start nginx-beacon
+```
 ## Update certificate of server running in Docker container
 
 1. Enter a console inside container: `$ docker exec -it <container-name> <bash|sh>`
