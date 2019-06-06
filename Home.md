@@ -6,9 +6,16 @@ In this wiki you will find several tips and details about the development and ma
 
 ## Sections
 
+1. Amazon AWS Services.
+1. Cronjobs running.
+1. Database changes.
+1. DRAND.
+1. Entropy Sources.
+1. Hardware in Combiner server.
 1. System Architecture.
-2. Security Requirements.
-3. Security Tools.
-4. Security Upgrade Procedure.
-5. Entropy Sources.
-6. Troubleshooting (Emergency Procedures).
+1. Security Requirements.
+1. Security Tools.
+1. Security Upgrade Procedure.
+1. System Architecture.
+1. TLS Certificate.
+1. Troubleshooting (Emergency Procedures).
