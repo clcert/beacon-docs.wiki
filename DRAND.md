@@ -16,6 +16,5 @@ $ docker run --rm --name drand -p 8080:8080 --volume $HOME/.drand/:/root/.drand/
 Copy group files and start DKG process
 ```
 $ docker cp group.toml drand:/root/
-$ docker cp small_active.toml drand:/root/
-$ docker exec drand drand share --from /root/small_active.toml /root/group.toml
+$ docker exec drand drand share /root/group.toml
 ```
