@@ -1,5 +1,3 @@
-# Database Changes
-
 ## Add or modify table (model)
 In order to add or modify a table (model), follow this steps:
 
