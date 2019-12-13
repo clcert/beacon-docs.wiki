@@ -46,3 +46,4 @@ $ docker start nginx-beacon
 
 1. Enter a console inside container: `$ docker exec -it <container-name> <bash|sh>`
 2. Update certificate: `$ certbot renew`
+3. Restart container: `$ docker restart <container-name>`
