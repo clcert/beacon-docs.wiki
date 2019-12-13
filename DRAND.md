@@ -23,4 +23,5 @@ $ docker exec drand drand share /root/group.toml
 stop port 80 service
 $ docker run --rm -e ADMIN_MAIL=cgomez@clcert.cl -e DOMAIN=random.uchile.cl -p 80:80 -v ~/letsencrypt-dedis/:/etc/letsencrypt --privileged mdiazcl/dockercrypt
 $ docker restart drand
+restart port 80 service
 ```
