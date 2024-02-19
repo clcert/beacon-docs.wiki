@@ -20,8 +20,9 @@ $ docker exec drand drand share /root/group.toml
 ```
 ## Update TLS certificate
 ```
-stop port 80 service
-$ docker run --rm -e ADMIN_MAIL=cgomez@clcert.cl -e DOMAIN=random.uchile.cl -p 80:80 -v ~/letsencrypt-dedis/:/etc/letsencrypt --privileged mdiazcl/dockercrypt
-$ docker restart drand
-restart port 80 service
+$ PATH=$PATH:/home/cgomez/go/bin
+$ drand stop
+$ docker run --rm -e ADMIN_MAIL=cjgomez@uchile.cl -e DOMAIN=loe.random.uchile.cl -p 80:80 -v /beacon/letsencrypt-docker:/etc/letsencrypt mdiazcl/dockercrypt
+$ sudo chown -R cgomez:beacon /beacon/letsencrypt-docker/
+$ drand start --tls-cert /beacon/letsencrypt-docker/live/loe.random.uchile.cl/fullchain.pem --tls-key /beacon/letsencrypt-docker/live/loe.random.uchile.cl/privkey.pem --verbose --control 8888 --private-listen 0.0.0.0:8080 --metrics 127.0.0.1:9999 >> /beacon/drand-logs/mainnet.log 2>&1 &
 ```
